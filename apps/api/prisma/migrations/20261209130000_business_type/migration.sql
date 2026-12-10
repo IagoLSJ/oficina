@@ -1,0 +1,2 @@
+CREATE TYPE "BusinessType" AS ENUM ('WORKSHOP', 'STORE', 'HYBRID');
+ALTER TABLE "Tenant" ADD COLUMN "businessType" "BusinessType" NOT NULL DEFAULT 'WORKSHOP';

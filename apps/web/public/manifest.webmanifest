@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Oficina Gestão",
+  "short_name": "Oficina",
+  "description": "Gestão simples para oficina mecânica.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#1768d5",
+  "icons": [
+    { "src": "/icons/oficina.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

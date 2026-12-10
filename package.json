@@ -1,0 +1,24 @@
+{
+  "name": "oficina-saas",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/api",
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev -w @oficina/api",
+    "dev:web": "npm run dev -w @oficina/web",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run format:check",
+    "format": "prettier --write \"**/*.{ts,vue,json,md,yml,yaml}\" && npm run db:format -w @oficina/api",
+    "format:check": "prettier --check \"**/*.{ts,vue,json,md,yml,yaml}\"",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3"
+  }
+}
